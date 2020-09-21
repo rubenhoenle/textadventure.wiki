@@ -1,0 +1,1 @@
+Hier werden alle besonderen Funktionalitäten aufgelistet, die im Spiel implementiert wurden.

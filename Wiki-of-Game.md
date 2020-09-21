@@ -1,0 +1,1 @@
+Hier sind alle Informationen zu finden, die das Gameplay und die Funktionalitäten des Spiels betreffen.

@@ -1,0 +1,1 @@
+Hier können alle Informationen gefunden werden, die Workflows, Git, Regeln, Richtlinien oder das Project Setup betreffen.
